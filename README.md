@@ -14,9 +14,9 @@ Technical documentation for a residential project with **minimal upfront plannin
 
 | Stage | File | Focus |
 | :--- | :--- | :--- |
-| 🏚️ **Initial state** | `docs/01-before-installation.jpg` | Prior outlet and branch on brick base |
-| ✏️ **Planning sketch** | `docs/02-planning-sketch.jpg` | Quick tablet diagram for buying and orientation |
-| ⚙️ **Completed install** | `docs/03-after-installation.jpg` | Physical assembly with serviceable unions and copper transition |
-| 🗺️ **As-Built Diagram** | `docs/04-as-built-diagram.png` | Final reconciliation of components and flow direction[cite: 1, 2, 3, 4] |
+| 🏚️ **Initial state** | `before.jpg` | Prior outlet and branch on brick base |
+| ✏️ **Planning sketch** | `sketch.jpg` | Quick tablet diagram for buying and orientation |
+| ⚙️ **Completed install** | `after.jpg` | Physical assembly with serviceable unions and copper transition |
+| 🗺️ **As-Built Diagram** | `diagram.jpg` | Final reconciliation of components and flow direction[cite: 1, 2, 3, 4] |
 
 
