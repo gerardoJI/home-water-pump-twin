@@ -8,7 +8,8 @@ Technical documentation for a residential project with **minimal upfront plannin
 
 * 📝 **Pre-planning (brief):** Tablet sketch and shopping-oriented prep to map cuts, **bypass**, and valves.
 * 🔧 **Field execution:** Mounting the **1/4 HP booster pump**, **CPVC**, **union nuts**, ball valves, and transition to **copper** (acknowledging that **soldering isn't my strong suit**).
-* 📐 **As-built analysis & reconciliation:** Comparing the final result against the sketch, ordering flow logic, and catching discrepancies (for example, the initial photo shows **750 L** while the as-built diagram shows **950 L**).
+* 📐 **As-built analysis & reconciliation:** Comparing the final result against the sketch and ordering flow logic.
+* 🤖 **AI-assisted digital twin:** Designing an interactive HTML twin (`index.html`) that models the booster pump and its internal **VFD** behavior.
 
 ## 📸 Visual Evidence
 
