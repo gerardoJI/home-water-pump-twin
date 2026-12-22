@@ -14,9 +14,9 @@ Technical documentation for a residential project with **minimal upfront plannin
 
 | Stage | File | Focus |
 | :--- | :--- | :--- |
-| 🏚️ **Initial state** | ![Initial state](before.jpg) | Prior outlet and branch on brick base |
+| 🏚️ **Initial state** | ![Initial state](before.jpg) | Water installation without a booster pump |
 | ✏️ **Planning sketch** |![Planning sketch](sketch.jpg) | Quick tablet diagram for buying and orientation |
 | ⚙️ **Completed install** | ![Completed install](result.jpg) | Physical assembly with serviceable unions and copper transition |
-| 🗺️ **As-Built Diagram** | ![Built Diagram](diagram.jpg) | Final reconciliation of components and flow direction[cite: 1, 2, 3, 4] |
+| 🗺️ **As-Built Diagram** | ![Built Diagram](diagram.jpg) | Final reconciliation of components and flow direction |
 
 
