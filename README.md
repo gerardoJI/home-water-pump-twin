@@ -19,12 +19,4 @@ Technical documentation for a residential project with **minimal upfront plannin
 | ⚙️ **Completed install** | `docs/03-after-installation.jpg` | Physical assembly with serviceable unions and copper transition |
 | 🗺️ **As-Built Diagram** | `docs/04-as-built-diagram.png` | Final reconciliation of components and flow direction[cite: 1, 2, 3, 4] |
 
-## 🧠 Career Transferability
 
-* 🎯 **Technical self-awareness:** Offsetting execution gaps (soldering) with **serviceable design** and **traceability**.
-* 📊 **Support & operations:** Stabilizing first doesn't rule out **auditing, documenting, and reconciling** afterward to lower the cost of the next incident.
-
-## ✅ Reconciliation Checklist
-
-* 🏷️ **Tank capacity:** Confirm on-site whether it is **750 L** or **950 L** and align the as-built label[cite: 1, 4].
-* 🔒 **Privacy:** Verify that images don't expose sensitive data or unwanted references.
