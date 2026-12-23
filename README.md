@@ -24,8 +24,6 @@ Technical documentation for a residential project with **minimal upfront plannin
 
 ![Interactive Digital Twin Preview](twin.png)
 
-> 🔗 **[Open the interactive Digital Twin](https://gerardoJl.github.io/home-water-pump-twin/)**
-
 Built as a lightweight, self-contained HTML simulator (`index.html`), this **digital twin** models the real-world behavior of the **1/4 HP booster pump** and its internal **VFD (Variable Frequency Drive)**. It lets you explore how the hydraulic setup and bypass valves interact, visualize system response, and understand what happens under the hood without having to tear open the piping or risk an actual leak.
 
 ## 🧮 Core Mathematical Models
