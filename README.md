@@ -22,7 +22,7 @@ Technical documentation for a residential project with **minimal upfront plannin
 
 ## 🖥️ Digital Twin Preview
 
-![Interactive Digital Twin Preview](twin.jpg)
+![Interactive Digital Twin Preview](twin.png)
 
 > 🔗 **[Open the interactive Digital Twin](https://gerardoJl.github.io/home-water-pump-twin/)**
 
